@@ -26,7 +26,7 @@ app_license = "cc0-1.0"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/mfx/css/mfx.css"
-# app_include_js = "/assets/mfx/js/mfx.js"
+app_include_js = "mfx.bundle.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/mfx/css/mfx.css"
