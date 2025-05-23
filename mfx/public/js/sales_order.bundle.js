@@ -1,8 +1,8 @@
 frappe.ui.form.on('Sales Order', {
   refresh: function(frm) {
-    frm.trigger("add_export_holiday_button")
+    frm.trigger("add_update_project_button")
   },
-  add_export_holiday_button: function(frm) {
+  add_update_project_button: function(frm) {
     frm.add_custom_button(
       __("Update Project"),
       () => {
